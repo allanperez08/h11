@@ -8,7 +8,6 @@ Proyecto de Gestión Benéfica (Hoja de Trabajo 11)
 
 
 
-Este es un sistema de gestión de proyectos benéficos desarrollado para el curso de Base de Datos II. Utiliza el stack MERN (MongoDB, Express, React, Node.js) y demuestra patrones de diseño NoSQL como Referencias e Incrustación (Embedding).
 
 🛠️ Tecnologías Utilizadas
 
@@ -23,7 +22,7 @@ Base de Datos: MongoDB
 Sigue estos pasos para correr el proyecto en tu máquina local.
 
 REQUISITO INDISPENSABLE: MongoDB como Replica Set
-Este proyecto utiliza Transacciones ACID de MongoDB (para una lógica de negocio robusta, como la que vimos en la ferretería). Las transacciones solo funcionan si tu instancia de MongoDB se está ejecutando como un "Replica Set".
+Este proyecto utiliza Transacciones ACID de MongoDB. Las transacciones solo funcionan si tu instancia de MongoDB se está ejecutando como un "Replica Set".
 
 
 Iniciar el Replica Set (Solo la primera vez):
