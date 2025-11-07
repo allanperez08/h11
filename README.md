@@ -37,7 +37,7 @@ Escribe exit.
 
 1. Clonar el Repositorio
 
-git clone <URL_DE_TU_REPOSITORIO_GIT>
+git clone <https://github.com/allanperez08/h11>
 cd proyecto-benefico
 
 
